@@ -1,9 +1,12 @@
 {
-  "name": "@local/dsh-dev-preset",
+  "name": "@fantasyfactor/dsh-dev-preset",
   "version": "1.0.0",
   "private": true,
   "type": "module",
   "description": "Dev agent preset for DeepSeek Harness: the cordis preset plugin list with an editable system-level development prompt.",
+  "engines": {
+    "dsh": "^0.4.0-rc.2"
+  },
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"

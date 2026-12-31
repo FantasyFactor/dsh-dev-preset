@@ -13,7 +13,7 @@ A local DSH bundle that registers the Agent preset `dev` ("开发模式" / Devel
 | `skills/code-writer/` | 技能包：`SKILL.md` + `steps/step.md` + `references/constraints-{csharp,python,nodejs}.md` |
 | `README.md` | 本文件：预设的提示词中英文对照 |
 
-`skills/code-writer` 通过预设里 `skill-filesystem.customSkillDirs` 的第二个条目挂载（用 `baseUrl` 解析 `@local/dsh-dev-preset/package.json`），所以只对「开发模式」会话可见；standard 等预设看不到它。
+`skills/code-writer` 通过预设里 `skill-filesystem.customSkillDirs` 的第二个条目挂载（用 `baseUrl` 解析 `@fantasyfactor/dsh-dev-preset/package.json`），所以只对「开发模式」会话可见；standard 等预设看不到它。
 
 ## 生效方式 / How it takes effect
 
